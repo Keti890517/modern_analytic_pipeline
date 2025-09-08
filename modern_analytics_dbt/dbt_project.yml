@@ -32,5 +32,11 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   modern_analytics_dbt:
     # Config indicated by + and applies to all files under models/example/
-    example:
+    1_staging:
+      +materialized: ephemeral
+    2_intermediate:
+      +materialized: view
+    3_marts:
+      +materialized: table
+    4_reporting:
       +materialized: view

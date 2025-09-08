@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: nyc_taxi_source
+    database: modern_analytics
+    schema: ""
+    tables:
+      - name: nyc_taxi

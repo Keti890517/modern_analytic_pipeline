@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: fact_monthly_revenue
+    description: "Monthly taxi revenue KPIs"
+    columns:
+      - name: total_revenue
+        tests:
+          - not_null
+      - name: total_trips
+        tests:
+          - not_null
+          - greater_than:
+              value: 0
